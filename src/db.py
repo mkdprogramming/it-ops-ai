@@ -3,7 +3,7 @@ import os, sqlite3
 from datetime import datetime, timedelta
 
 def db_path():
-    return os.getenv("ITOPS_DB", os.path.join(os.path.dirname(__file__), "..", "data", "itops.db"))
+        return os.getenv("ITOPS_DB", "/tmp/itops.db")
 
 def connect():
     path = db_path()
